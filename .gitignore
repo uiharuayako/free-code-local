@@ -1,15 +1,15 @@
-node_modules/
-dist/
+/node_modules/
+/dist/
 
 # Local build outputs
-cli
-cli-dev
-cli-linux-x64
-cli-macos-x64
-cli-macos-arm64
-cli-dev-linux-x64
-cli-dev-macos-x64
-cli-dev-macos-arm64
+/cli
+/cli-dev
+/cli-linux-x64
+/cli-macos-x64
+/cli-macos-arm64
+/cli-dev-linux-x64
+/cli-dev-macos-x64
+/cli-dev-macos-arm64
 
 # Local environment files
 .env
