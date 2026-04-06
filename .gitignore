@@ -1,0 +1,27 @@
+node_modules/
+dist/
+
+# Local build outputs
+cli
+cli-dev
+cli-linux-x64
+cli-macos-x64
+cli-macos-arm64
+cli-dev-linux-x64
+cli-dev-macos-x64
+cli-dev-macos-arm64
+
+# Local environment files
+.env
+.env.local
+.env.*.local
+
+# OS / editor noise
+.DS_Store
+.idea/
+.vscode/
+
+# Local archives and scratch files
+*.log
+*.zip
+openclaw/
